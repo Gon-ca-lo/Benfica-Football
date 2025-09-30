@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SL Benfica | Home</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script></head>
+<body>
+  <header>
+    <h1>Sport Lisboa e Benfica</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><span>|</span></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="events.html">Events</a></li>
+        <li><span>|</span></li>
+        <li><a href="join.html">Join Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="store.html">Store</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main CTA Sections -->
+  <main>
+    <section class="cta-sections">
+      <!-- About Us -->
+      <div class="cta-card">
+        <img src="images/benfica-team.jpg" alt="Squad">
+        <div class="cta-overlay"></div>
+        <h2>Meet Our Squad</h2>
+        <a class="cta-btn"></a>><!-- href= smooth scroll down to -->Explore</a>
+        <p>They're the ones giving it all on the field for our banner.</p>
+      </div>
+
+      <!-- Calendar & Trophies -->
+      <div class="cta-card">
+        <img src="images/benfica-museum.jpg" alt="Trophies">
+        <div class="cta-overlay"></div>
+        <h2>History & Trophies</h2>
+        <a href="about.html" class="cta-btn">Discover</a>
+        <p>Our glorious days and greatest achievements.</p>
+      </div>
+
+      <!-- Store -->
+      <div class="cta-card">
+        <img src="images/benfica-store.JPG" alt="Store">
+        <div class="cta-overlay"></div>
+        <h2>Official Store</h2>
+        <a href="store.html" class="cta-btn">Shop Now</a>
+        <p>Buy jerseys, scarves, accessories and more.</p>
+      </div>
+
+      <!-- Events -->
+      <div class="cta-card">
+        <img src="images/benfica-fans.jpg" alt="Events">
+        <div class="cta-overlay"></div>
+        <h2>Events</h2>
+        <a href="events.html" class="cta-btn">Join Us</a>
+        <p>Don't miss upcoming matches, fan gatherings and live shows.</p>
+      </div>
+    </section>
+
+        <!---------- SQUAD ---------->
+    <section id="squad">
+      <div class="squad-header">
+        <h2>First Team Squad</h2>
+        <div class="season-select">
+          <button id="seasonBtn">Select Season ▼</button>
+          <ul id="seasonList" class="hidden">
+            <!-- dynamically populated -->
+          </ul>
+        </div>
+      </div>
+      <table id="squadTable">
+        <thead>
+          <tr>
+            <th data-sort="position">Position</th>
+            <th></th>
+            <th data-sort="name">Name</th>
+            <th data-sort="age">Age</th>
+            <th data-sort="value">Market Value (€M)</th>
+            <th data-sort="salary">Salary (€K/w)</th>
+            <th data-sort="contract">Contract Until</th>
+            <th data-sort="goals">Goals</th>
+            <th data-sort="assists">Assists</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- players inserted dynamically -->
+          <tr>
+            <td>GK</td>
+            <td><img src="images/players/anatoliy-trubin.jpg" alt="Anatoliy Trubin"></td>
+            <td>Anatoliy Trubin</td>
+            <td>23</td>
+            <td>35</td>
+            <td>35</td>
+            <td>2028</td>
+            <td>0</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>GK</td>
+            <td><img src="images/players/samuel-soares.jpeg" alt="Samuel Soares"></td>
+            <td>Samuel Soares</td>
+            <td>22</td>
+            <td>1</td>
+            <td>5</td>
+            <td>2027</td>
+            <td>0</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>RB</td>
+            <td><img src="images/players/alexander-bah.jpg" alt="Alexander Bah"></td>
+            <td>Alexander Bah</td>
+            <td>26</td>
+            <td>12</td>
+            <td>20</td>
+            <td>2027</td>
+            <td>1</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>RB</td>
+            <td><img src="images/players/tiago-araújo.jpg" alt="Tiago Araújo"></td>
+            <td>Tiago Araújo</td>
+            <td>23</td>
+            <td>2.5</td>
+            <td>8</td>
+            <td>2026</td>
+            <td>0</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>CB</td>
+            <td><img src="images/players/nicolás-otamendi.jpg" alt="Nicolás Otamendi"></td>
+            <td><span class="captain">C</span> Nicolás Otamendi</td>
+            <td>37</td>
+            <td>2</td>
+            <td>60</td>
+            <td>2026</td>
+            <td>3</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>CB</td>
+            <td><img src="images/players/antónio-silva.jpg" alt="António Silva"></td>
+            <td>António Silva</td>
+            <td>21</td>
+            <td>45</td>
+            <td>25</td>
+            <td>2027</td>
+            <td>5</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>CB</td>
+            <td><img src="images/players/morato.jpg" alt="Morato"></td>
+            <td>Morato</td>
+            <td>23</td>
+            <td>15</td>
+            <td>15</td>
+            <td>2028</td>
+            <td>2</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>LB</td>
+            <td><img src="images/players/álex-grimaldo.jpg" alt="Álex Grimaldo"></td>
+            <td>Álex Grimaldo</td>
+            <td>28</td>
+            <td>18</td>
+            <td>30</td>
+            <td>2026</td>
+            <td>4</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td>LB</td>
+            <td><img src="images/players/ristic.jpg" alt="Ristic"></td>
+            <td>Ristic</td>
+            <td>29</td>
+            <td>3</td>
+            <td>12</td>
+            <td>2026</td>
+            <td>0</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>CM</td>
+            <td><img src="images/players/orkun-kökcü.jpg" alt="Orkun Kökçü"></td>
+            <td>Orkun Kökçü</td>
+            <td>24</td>
+            <td>30</td>
+            <td>45</td>
+            <td>2028</td>
+            <td>6</td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <td>CM</td>
+            <td><img src="images/players/joão-neves.jpg" alt="João Neves"></td>
+            <td>João Neves</td>
+            <td>19</td>
+            <td>55</td>
+            <td>20</td>
+            <td>2028</td>
+            <td>3</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td>CM</td>
+            <td><img src="images/players/florentino-luís.jpg" alt="Florentino Luís"></td>
+            <td>Florentino Luís</td>
+            <td>25</td>
+            <td>18</td>
+            <td>15</td>
+            <td>2027</td>
+            <td>1</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>CAM</td>
+            <td><img src="images/players/rafa-silva.jpg" alt="Rafa Silva"></td>
+            <td>Rafa Silva</td>
+            <td>31</td>
+            <td>10</td>
+            <td>40</td>
+            <td>2025</td>
+            <td>12</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td>RW</td>
+            <td><img src="images/players/ángel-di-maría.jpg" alt="Ángel Di María"></td>
+            <td>Ángel Di María</td>
+            <td>36</td>
+            <td>5</td>
+            <td>60</td>
+            <td>2025</td>
+            <td>9</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <td>LW</td>
+            <td><img src="images/players/david-neres.jpg" alt="David Neres"></td>
+            <td>David Neres</td>
+            <td>27</td>
+            <td>22</td>
+            <td>35</td>
+            <td>2028</td>
+            <td>8</td>
+            <td>11</td>
+          </tr>
+          <tr>
+            <td>ST</td>
+            <td><img src="images/players/petar-musa.jpg" alt="Petar Musa"></td>
+            <td>Petar Musa</td>
+            <td>26</td>
+            <td>10</td>
+            <td>25</td>
+            <td>2027</td>
+            <td>14</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>ST</td>
+            <td><img src="images/players/arthur-cabral.jpg" alt="Arthur Cabral"></td>
+            <td>Arthur Cabral</td>
+            <td>27</td>
+            <td>12</td>
+            <td>30</td>
+            <td>2027</td>
+            <td>11</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>ST</td>
+            <td><img src="images/players/cyle-larin.jpg" alt="Cyle Larin"></td>
+            <td>Cyle Larin</td>
+            <td>29</td>
+            <td>6</td>
+            <td>18</td>
+            <td>2026</td>
+            <td>7</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </section>
+
+    <!---------- COACH ---------->
+    <section id="coach">
+      <h2>Coach</h2>
+      <div class="coach-card">
+          <img src="images/staff/coach.jpg" alt="Coach">
+        <div>
+          <h3>Bruno Lage</h3>
+          <p>Achievements: Primeira Liga Champion 2018/19</p>
+        </div>
+      </div>
+    </section>
+
+    <!---------- STAFF ---------->
+    <section id="staff">
+      <h2>Technical Staff</h2>
+      <div class="staff-grid">
+        <div class="staff-member">
+          <img src="images/staff/assistant-coach1.jpg" alt="Assistant">
+          <p><strong>Assistant Coach</strong></p>
+          <p>Tactics</p>
+        </div>
+
+        <div class="staff-member">
+          <img src="images/staff/assistant-coach2.jpg" alt="Physio">
+          <p><strong>Assistant Coach</strong></p>
+          <p>Analytics</p>
+        </div>
+        <div class="staff-member">
+          <img src="images/staff/assistant-coach3.jpg" alt="Physio">
+          <p><strong>Assistant Coach</strong></p>
+          <p>Match preparation</p>
+        </div>
+        <!-- More staff -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SL Benfica. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,234 @@
+/*---------- TROPHIES ----------*/
+/* Section heading styling, similar to #history h2 */
+#trophies h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  position: relative;
+  display: inline-block;
+  padding: 5px 20px;
+  background: linear-gradient(90deg, #ff1a1a, #b30000);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+#trophies h2::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 3px;
+  background: gold;
+  box-shadow: 0 0 8px gold;
+  border-radius: 2px;
+}
+/* Container for all seasons */
+#trophies .seasons {
+  display: flex;
+  flex-wrap: wrap;       /* allow wrapping to next row if too many */
+  justify-content: center; /* center the boxes */
+  gap: 20px;             /* space between season boxes */
+}
+/* Individual season boxes */
+#trophies .season {
+  background: rgba(20, 20, 20, 0.75);
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;          /* set fixed width for side-by-side layout */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#trophies .season:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+
+/* Season heading styling */
+#trophies .season h3 {
+  color: gold;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 0 0 8px gold;
+}
+/* List styling */
+#trophies .season ul {
+  list-style: inside disc;
+  padding-left: 0;
+  color: #f5f5f5;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+#trophies .season ul li {
+  margin-bottom: 6px;
+}
+
+/*---------- STADIUM ----------*/
+#stadium img {
+  width: 80%;
+  border-radius: 20px;
+  margin-top: 1rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.8);
+}
+#stadium p {
+  margin: 0 auto;
+  font-size: 20px;
+  color: #f5f5f5; /* light text */
+  background: rgba(0, 0, 0, 0.65); /* dark semi-transparent background */
+  padding: 15px;
+  border-radius: 10px;
+  width: fit-content; /* shrink-wrap to text */
+  max-width: 90%; /* responsive */
+}
+
+/*---------- HISTORY ----------*/
+#history h2, #stadium h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  position: relative;
+  display: inline-block;
+  padding: 5px 15px;
+  background: linear-gradient(90deg, #b30000, #ff1a1a);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+#history h2::after, #stadium h2::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 3px;
+  background: gold;
+  box-shadow: 0 0 8px gold;
+  border-radius: 2px;
+}
+#history p {
+  margin: 0 auto;
+  width: 800px;
+  background: rgba(139, 0, 0, 0.65);
+  padding: 20px;
+  border-radius: 12px;
+  color: #f5f5f5;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/*---------- HALL OF FAME ----------*/
+#hof h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 40px 0 25px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 900;
+  -webkit-text-stroke: #000 1px;
+  background: linear-gradient(180deg, #ffd700, #e60000, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+}
+#hof h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 4px;
+  background: linear-gradient(90deg, #e60000, #ffd700);
+  border-radius: 2px;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+}
+.hof-gallery {
+  margin: 0 auto;
+  width: 80%;
+  gap: 3rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.hof-container {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #111;
+  padding: 20px 0;
+}
+.hof-track {
+  display: flex;
+  gap: 40px;
+}
+.hof-item {
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease, border 0.3s ease, color 0.3s ease;
+}
+.hof-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  transition: transform 0.3s ease, border 0.3s ease;
+}
+.hof-item:hover img {
+  transform: scale(1.15);
+  border: 3px solid gold;
+}
+.hof-item:hover p {
+  color: gold;
+  text-shadow: 0 0 8px rgba(255,215,0,0.8);
+}
+
+/*---------- PRESIDENTS ----------*/
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  background: rgba(0,0,0,0.6);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+th, td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #555;
+}
+th {
+  cursor: pointer;
+  background: #e60000;
+}
+tr:hover {
+  background: rgba(255,255,255,0.1);
+}
+td img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #e60000;
+  box-shadow: 0 0 6px rgba(0,0,0,0.6);
+  transition: transform 0.2s ease;
+}
+td img:hover {
+  transform: scale(1.15);
+  border-color: gold;
+  box-shadow: 0 0 12px gold;
+}
+th:nth-child(2), td:nth-child(2) {
+  text-align: center;
+}

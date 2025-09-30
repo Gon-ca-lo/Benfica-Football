@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SL Benfica | Store</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="join.css">
+  <script src="join.js" defer></script></head>
+<body>
+  <header>
+    <h1>Sport Lisboa e Benfica</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><span>|</span></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="events.html">Events</a></li>
+        <li><span>|</span></li>
+        <li><a href="join.html" class="active">Join Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="store.html">Store</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!---------- SUCCESS CAROUSEL ---------->
+    <section class="success-carousel">
+      <div class="carousel-wrapper">
+        
+        <!-- Slide -->
+        <div class="slide active">
+          <div id="slide1-bg" class="slide-bg"></div>
+          <div class="slide-content">
+            <h2>João Félix</h2>
+            <p>From Benfica youth academy to Atlético Madrid & Chelsea star.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div id="slide2-bg" class="slide-bg"></div>
+          <div class="slide-content">
+            <h2>Bernardo Silva</h2>
+            <p>Trained at Benfica, now a Champions League winner at Man City.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div id="slide3-bg" class="slide-bg"></div>
+          <div class="slide-content">
+            <h2>Renato Sanches</h2>
+            <p>Benfica graduate who conquered Europe with Portugal at Euro 2016.</p>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="success-btn1">&#10094;</button>
+        <button class="success-btn2">&#10095;</button>
+
+        <!-- Progress balls -->
+        <div class="loaders"></div>
+
+        <!-- CTA -->
+        <a href="#academy-form" class="academy-a">Join the Academy</a>
+      </div>
+    </section>
+
+    <!---------- MEMBERS ---------->
+    <section class="members">
+      <h2>Become a Member</h2>
+      <p>Be part of the Benfica family. Exclusive benefits include:</p>
+      <ul class="benefits-sections">
+        <!-- Benefit1 -->
+        <li class="benefits-card">
+          <div class="benefits-overlay"></div>
+          <p>Priority tickets for all Matches</p>
+        </li>
+
+        <!-- Benefit2 -->
+        <li class="benefits-card">
+          <div class="benefits-overlay"></div>
+          <p>Exclusive discounts at the Store</p>
+        </li>
+
+        <li class="members-card"><a href="#members-form" class="members-a">Join as Member</a></li>
+
+        <!-- Benefit3 -->
+        <li class="benefits-card">
+          <div class="benefits-overlay"></div>
+          <p>Access to members-only Events</p>
+        </li>
+
+        <!-- Benefit4 -->
+        <li class="benefits-card">
+          <div class="benefits-overlay"></div>
+          <p>Voting rights in club Decisions</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ACADEMY FORM MODAL -->
+    <div id="academy-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Academy Registration</h2>
+        <form>
+          <input type="text" placeholder="Full Name" required>
+          <input type="number" placeholder="Age" required>
+          <input type="email" placeholder="Email" required>
+          <input type="tel" placeholder="Phone" required>
+          <textarea placeholder="Tell us about your football background"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MEMBER FORM MODAL -->
+    <div id="members-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Become a Member</h2>
+        <form>
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+          <input type="tel" placeholder="Phone" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SL Benfica. All rights reserved.</p>
+  </footer>
+</body>
+</html>

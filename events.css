@@ -1,0 +1,188 @@
+/*---------- CALENDAR1 ----------*/
+/* Titles for both sections */
+.calendar1 h2, .events-section h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 40px 0 25px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-weight: 900;
+  -webkit-text-stroke: #000 1px;
+  background: linear-gradient(180deg, #ffd700, #e60000, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+}
+.calendar1 h2::after, .events-section h2::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 4px;
+  background: linear-gradient(90deg, #e60000, #ffd700);
+  border-radius: 2px;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+}
+
+.calendar1-grid {
+  display: flex;
+  flex-wrap: wrap; /* allow wrapping if screen is too small */
+  gap: 10px;
+  padding: 20px;
+  justify-content: flex-start; /* align to left */
+}
+.game {
+  background: #ece7dd; /* off-white / dirty white */
+  border-radius: 12px;
+  padding: 10px;
+  width: 180px; /* small width */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0; /* prevent shrinking too small */
+}
+.game:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+.game .date {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #b10000;
+}
+.game .teams {
+  font-size: 1em;
+  color: #1a1a1a;
+}
+
+/*---------- MODALS ----------*/
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 50;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.modal-content {
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a 70%); /* subtle dark gradient */
+  border: 1px solid #ff0033; /* faint golden border */
+  box-shadow: 0 0 10px #ff0033, 0 0 20px #ff0033, 0 0 30px #ff0033, 0 0 40px #ff0033;  margin: 5% auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 800px;
+  position: relative;
+}
+.close {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+/* Match modal titles */
+#match-details h2 {
+  margin-top: 0;
+  color: #ffcc00; /* same gold */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 2rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  padding: 5px 15px;
+  background: linear-gradient(90deg, #b10000, #ff3300);
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ffcc00, 0 0 30px #b10000;
+}
+/* Modals btns */
+.modal-content button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background: linear-gradient(90deg, #d10000, #700000, #d10000);
+  cursor: pointer;
+  transition: all 0.3s ease, background-position 0.5s;
+  background-size: 200% auto;
+  box-shadow: 0 0 10px rgba(177, 0, 0, 0.6), 0 0 20px rgba(255, 0, 0, 0.4);
+}
+.modal-content button:hover {
+  background-position: right center;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 50, 50, 0.9), 0 0 30px rgba(255, 0, 0, 0.6);
+}
+#event-details h2 {
+  margin-top: 0;
+  color: #ffcc00; /* bright gold to contrast black */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 2rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  padding: 5px 15px;
+  background: linear-gradient(90deg, #b10000, #ff3300); /* subtle red gradient */
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ffcc00, 0 0 30px #b10000; /* glowing effect */
+}
+
+/*---------- EVENTS ----------*/
+.events-section {
+  padding: 30px;
+}
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.event-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.event-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+.event-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.event-card h3 {
+  color: #b10000;
+  margin: 12px;
+}
+.event-card p {
+  margin: 0 12px 12px;
+}
+.details-btn {
+  display: block;
+  width: calc(100% - 24px);
+  margin: 0 12px 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #d10000, #700000, #d10000);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 1s ease;
+}
+.details-btn:hover {
+  background: linear-gradient(90deg, #700000, #d10000, #700000);
+}

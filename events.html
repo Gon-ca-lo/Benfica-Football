@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SL Benfica | Events</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="events.css">
+  <script src="events.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Sport Lisboa e Benfica</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><span>|</span></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><span>|</span></li>
+        <li><a href="join.html">Join Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="store.html">Store</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!---------- CALENDAR ---------->
+    <section class="calendar1">
+      <h2>Upcoming & Past Fixtures</h2>
+      <div class="calendar1-grid">
+        <!-- Example game square -->
+        <div class="game" data-match="benfica-vs-porto">
+          <span class="date">18 Aug 2025</span>
+          <span class="teams">Benfica vs Porto</span>
+        </div>
+        <div class="game" data-match="benfica-vs-sporting">
+          <span class="date">25 Aug 2025</span>
+          <span class="teams">Benfica vs Sporting</span>
+        </div>
+        <!-- Add more fixtures manually -->
+      </div>
+    </section>
+    <!-- Modal -->
+    <div id="match-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="match-details"></div>
+      </div>
+    </div>
+
+    <!---------- EVENTS ---------->
+    <section class="events-section">
+      <h2>Upcoming Experiences</h2>
+      <div class="events-grid">
+        <!-- Event card -->
+        <div class="event-card" data-event="museum-tour">
+          <img src="images/benfica-museum.jpg" alt="Museum Tour">
+          <h3>Benfica Museum Tour</h3>
+          <p>Guided journey through Benfica’s history and trophies.</p>
+          <button class="details-btn">More Info</button>
+        </div>
+
+        <div class="event-card" data-event="stadium-tour">
+          <img src="images/estádio-da-luz2.jpg" alt="Stadium Tour">
+          <h3>Estádio da Luz Tour</h3>
+          <p>Walk the pitch, visit the locker rooms and press area.</p>
+          <button class="details-btn">More Info</button>
+        </div>
+
+        <div class="event-card" data-event="matchday-vip">
+          <img src="images/benfica-vip.jpg" alt="VIP Experience">
+          <h3>Matchday VIP Experience</h3>
+          <p>Premium seats, lounge access and player meet & greet.</p>
+          <button class="details-btn">More Info</button>
+        </div>
+
+        <div class="event-card" data-event="kids-day">
+          <img src="images/junior-eagles.jpg" alt="Kids Day">
+          <h3>Junior Eagles Day</h3>
+          <p>Fun football activities for kids with Benfica coaches.</p>
+          <button class="details-btn">More Info</button>
+        </div>
+      </div>
+    </section>
+    <!-- Modal -->
+    <div id="event-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="event-details"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+      <p>© 2025 Sport Lisboa e Benfica</p>
+  </footer>
+</body>
+</html>

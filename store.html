@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SL Benfica | Store</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script></head>
+<body>
+  <header>
+    <h1>Sport Lisboa e Benfica</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><span>|</span></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="events.html">Events</a></li>
+        <li><span>|</span></li>
+        <li><a href="join.html">Join Us</a></li>
+        <li><span>|</span></li>
+        <li><a href="store.html" class="active">Store</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!---------- STORE ---------->
+    <section class="store-section">
+      <div class="products-grid">
+        <!-- Product Cards -->
+        <div class="product-card" data-id="1" data-name="Home Shirt 2024/25" data-price="89.99">
+          <img src="images/store/home-tshirt-2024-2025.png" alt="Home Shirt">
+          <h3>Home Shirt 2024/25</h3>
+          <p class="price">€89.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="2" data-name="Away Shirt 2024/25" data-price="89.99">
+          <img src="images/store/away-tshirt-2024-2025.png" alt="Away Shirt">
+          <h3>Away Shirt 2024/25</h3>
+          <p class="price">€89.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="3" data-name="Third Shirt 2024/25" data-price="89.99">
+          <img src="images/store/third-tshirt-2024-2025.png" alt="Third Shirt">
+          <h3>Third Shirt 2024/25</h3>
+          <p class="price">€89.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="4" data-name="Custom Shirt" data-price="99.99">
+          <img src="images/store/custom-tshirt.png" alt="Custom Shirt">
+          <h3>Custom Shirt</h3>
+          <p class="price">€99.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="5" data-name="Training Tracksuit" data-price="120.00">
+          <img src="images/store/training-tracksuit.png" alt="Tracksuit">
+          <h3>Training Tracksuit</h3>
+          <p class="price">€120.00</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="6" data-name="Goalkeeper Shirt" data-price="89.99">
+          <img src="images/store/gk-shirt.png" alt="Goalkeeper Shirt">
+          <h3>Goalkeeper Shirt</h3>
+          <p class="price">€89.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="7" data-name="Benfica Scarf" data-price="24.99">
+          <img src="images/store/benfica.scarf.png" alt="Benfica Scarf">
+          <h3>Benfica Scarf</h3>
+          <p class="price">€24.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="8" data-name="Cap" data-price="19.99">
+          <img src="images/store/cap.png" alt="Cap">
+          <h3>Benfica Cap</h3>
+          <p class="price">€19.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="9" data-name="Official Ball" data-price="34.99">
+          <img src="images/store/ball.png" alt="Ball">
+          <h3>Official Ball</h3>
+          <p class="price">€34.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-id="10" data-name="Mug" data-price="12.99">
+          <img src="images/store/mug.png" alt="Mug">
+          <h3>Benfica Mug</h3>
+          <p class="price">€12.99</p>
+          <button class="add-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+      <p>© 2025 Sport Lisboa e Benfica</p>
+  </footer>
+
+  <!---------- CART ---------->
+  <!-- Floating Cart -->
+  <div id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <p id="cart-total">Total: €0.00</p>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Checkout</h2>
+      <form id="checkout-form">
+        <label>Card Number</label>
+        <input type="text" required placeholder="1234 5678 9012 3456">
+        <label>Expiry Date</label>
+        <input type="text" required placeholder="MM/YY">
+        <label>CVV</label>
+        <input type="text" required placeholder="123">
+        <button type="submit">Pay Now</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

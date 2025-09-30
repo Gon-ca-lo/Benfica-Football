@@ -1,0 +1,321 @@
+{
+  "2010/2011": [],
+  "2011/2012": [],
+  "2012/2013": [],
+  "2013/2014": [],
+  "2014/2015": [],
+  "2015/2016": [],
+  "2016/2017": [],
+  "2017/2018": [],
+  "2018/2019": [],
+  "2019/2020": [],
+  "2020/2021": [],
+  "2021/2022": [],
+  "2022/2023": [],
+  "2023/2024": [],
+  "2024/2025": [],
+  "2025/2026": []
+}
+
+
+{
+  "2025/26": [
+    {
+      "position": "GK",
+      "img": "/assets/images/players/anatoliy-trubin.jpg",
+      "name": "Anatoliy Trubin",
+      "age": 24,
+      "marketValueM": 28,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "GK",
+      "img": "/assets/images/players/samuel-soares.jpg",
+      "name": "Samuel Soares",
+      "age": 23,
+      "marketValueM": 4,
+      "salaryKpw": null,
+      "contractUntil": 2027,
+      "goals":,
+      "assists":
+    },
+    {
+      "position": "CB",
+      "img": "/assets/images/players/antónio-silva.jpg",
+      "name": "António Silva",
+      "age": 21,
+      "marketValueM": 32,
+      "salaryKpw": null,
+      "contractUntil": 2027,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "position": "CB",
+      "img": "/assets/images/players/tomás-araújo.jpg",
+      "name": "Tomás Araújo",
+      "age": 23,
+      "marketValueM": 32,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals":,
+      "assists":
+    },
+    {
+      "position": "CB",
+      "img": "/assets/images/players/nicolás-otamendi.jpg",
+      "name": "Nicolás Otamendi",
+      "age": 37,
+      "marketValueM": 1,
+      "salaryKpw": null,
+      "contractUntil": 2026,
+      "goals":,
+      "assists":
+    },
+    {
+      "position": "CB",
+      "img": "/assets/images/players/gonçalo-oliveira.jpg",
+      "name": "Gonçalo Oliveira",
+      "age": 19,
+      "marketValueM": null,
+      "salaryKpw": null,
+      "contractUntil": null,
+      "goals":,
+      "assists":
+    },
+    {
+      "position": "LB",
+      "img": "/assets/images/players/samuel-dahl.jpg",
+      "name": "Samuel Dahl",
+      "age": 22,
+      "marketValueM": 7,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "position": "LB",
+      "img": "/assets/images/players/rafa-obrador.jpg",
+      "name": "Rafa Obrador",
+      "age": 21,
+      "marketValueM": 0.5,
+      "salaryKpw": null,
+      "contractUntil": 2030,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "RB",
+      "img": "/assets/images/players/amar-dedic.jpg",
+      "name": "Amar Dedic",
+      "age": 23,
+      "marketValueM": 12,
+      "salaryKpw": null,
+      "contractUntil": 2030,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "RB",
+      "img": "/assets/images/players/alexander-bah.jpg",
+      "name": "Alexander Bah",
+      "age": 27,
+      "marketValueM": 10,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "RB",
+      "img": "/assets/images/players/leandro-santos.jpg",
+      "name": "Leandro Santos",
+      "age": 19,
+      "marketValueM": 1,
+      "salaryKpw": null,
+      "contractUntil": null,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CDM",
+      "img": "/assets/images/players/florentino.jpg",
+      "name": "Florentino",
+      "age": 26,
+      "marketValueM": 22,
+      "salaryKpw": null,
+      "contractUntil": 2027,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "position": "CDM",
+      "img": "/assets/images/players/richard-ríos.jpg",
+      "name": "Richardo Ríos",
+      "age": 25,
+      "marketValueM": 16,
+      "salaryKpw": null,
+      "contractUntil": 2030,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CDM",
+      "img": "/assets/images/players/enzo-barrenechea.jpg",
+      "name": "Enzo Barrenechea",
+      "age": 24,
+      "marketValueM": 10,
+      "salaryKpw": null,
+      "contractUntil": 2026,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CDM",
+      "img": "/assets/images/players/manu-silva.jpg",
+      "name": "Manu Silva",
+      "age": 24,
+      "marketValueM": 10,
+      "salaryKpw": null,
+      "contractUntil": 2030,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CM",
+      "img": "/assets/images/players/frederik-aursnes.jpg",
+      "name": "Frederik Aursnes",
+      "age": 29,
+      "marketValueM": 20,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "position": "CM",
+      "img": "/assets/images/players/leandro-barreiro.jpg",
+      "name": "Leandro Barreiro",
+      "age": 25,
+      "marketValueM":15,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CM",
+      "img": "/assets/images/players/joão-veloso.jpg",
+      "name": "João Veloso",
+      "age": 20,
+      "marketValueM": 0.5,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CAM",
+      "img": "/assets/images/players/joão-rego.jpg",
+      "name": "João Rego",
+      "age": 20,
+      "marketValueM": 3,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "LW",
+      "img": "/assets/images/players/kerem-artürkoglu.jpg",
+      "name": "Kerem Artürkoglu",
+      "age": 26,
+      "marketValueM": 24,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "LW",
+      "img": "/assets/images/players/andreas-schjelderup.jpg",
+      "name": "Andreas Schjelderup",
+      "age": 21,
+      "marketValueM": 15,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "position": "LW",
+      "img": "/assets/images/players/bruma.jpg",
+      "name": "Bruma",
+      "age": 30,
+      "marketValueM": 7,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "RW",
+      "img": "/assets/images/players/gianluca-prestianni.jpg",
+      "name": "Gianluca Prestianni",
+      "age": 19,
+      "marketValueM": 8,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "RW",
+      "img": "/assets/images/players/tiago-gouveia.jpg",
+      "name": "Tiago Gouveia",
+      "age": 24,
+      "marketValueM": 4,
+      "salaryKpw": null,
+      "contractUntil": 2028,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CF",
+      "img": "/assets/images/players/vangelis-pavlidis.jpg",
+      "name": "Vangelis Pavlidis",
+      "age": 26,
+      "marketValueM": 35,
+      "salaryKpw": null,
+      "contractUntil": 2029,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "position": "CF",
+      "img": "/assets/images/players/franco-ivanovic.jpg",
+      "name": "Franco Ivanovic",
+      "age": 21,
+      "marketValueM": 13,
+      "salaryKpw": null,
+      "contractUntil": 2030,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "position": "CF",
+      "img": "/assets/images/players/henrique-araújo.jpg",
+      "name": "Henrique Araújo",
+      "age": 23,
+      "marketValueM": 2,
+      "salaryKpw": null,
+      "contractUntil": 2027,
+      "goals": 0,
+      "assists": 0
+    }
+  ]
+}
